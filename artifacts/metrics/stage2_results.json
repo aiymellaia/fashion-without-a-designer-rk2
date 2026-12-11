@@ -1,0 +1,94 @@
+{
+  "student": "Daurenkyzy Aiym",
+  "student_id": 38083,
+  "stage": 2,
+  "device_used": "cpu",
+  "feature_cnn_test_accuracy": 0.8878,
+  "beta_sweep": [
+    {
+      "beta": 0.1,
+      "recon_bce": 245.27,
+      "kl_div": 36.98,
+      "fashion_fid": 522.63,
+      "latent_linear_acc": 0.7538
+    },
+    {
+      "beta": 0.5,
+      "recon_bce": 248.13,
+      "kl_div": 17.32,
+      "fashion_fid": 469.44,
+      "latent_linear_acc": 0.7688
+    },
+    {
+      "beta": 1.0,
+      "recon_bce": 255.27,
+      "kl_div": 12.45,
+      "fashion_fid": 464.43,
+      "latent_linear_acc": 0.74
+    },
+    {
+      "beta": 2.0,
+      "recon_bce": 262.22,
+      "kl_div": 8.0,
+      "fashion_fid": 463.39,
+      "latent_linear_acc": 0.7362
+    },
+    {
+      "beta": 4.0,
+      "recon_bce": 270.57,
+      "kl_div": 5.3,
+      "fashion_fid": 447.69,
+      "latent_linear_acc": 0.7087
+    },
+    {
+      "beta": 10.0,
+      "recon_bce": 293.68,
+      "kl_div": 2.74,
+      "fashion_fid": 485.92,
+      "latent_linear_acc": 0.6713
+    }
+  ],
+  "quality_5runs_fid": {
+    "vae_beta1_mean": 292.901,
+    "vae_beta1_std": 17.072,
+    "cgan_mean": 81.73,
+    "cgan_std": 6.42
+  },
+  "tstr_5runs_accuracy": {
+    "trtr_real3k_mean": 0.8088,
+    "trtr_real3k_std": 0.0018,
+    "tstr_vae_mean": 0.6693,
+    "tstr_vae_std": 0.0102,
+    "tstr_cgan_mean": 0.6413,
+    "tstr_cgan_std": 0.0202,
+    "low_data_500real_mean": 0.7679,
+    "low_data_500real_std": 0.0037,
+    "augmented_500real_2kcgan_mean": 0.7648,
+    "augmented_500real_2kcgan_std": 0.0117
+  },
+  "mode_collapse": {
+    "real_mean_intra_class_l2": 15.851,
+    "cgan_mean_intra_class_l2": 10.3594,
+    "cgan_to_real_diversity_ratio": 0.6536,
+    "cgan_class_entropy": 2.1696,
+    "vae_class_entropy": 2.0741,
+    "max_entropy_ln10": 2.3026,
+    "cgan_modes_covered_of_10": 9,
+    "vae_modes_covered_of_10": 9,
+    "cgan_label_conditioning_accuracy": 0.772,
+    "cgan_unique_nn_rate": 0.188,
+    "vae_unique_nn_rate": 0.042
+  },
+  "nn_privacy_check": {
+    "pixel_nn_dist_real_test_mean": 3.9911,
+    "pixel_nn_dist_vae_mean": 3.7342,
+    "pixel_nn_dist_cgan_mean": 5.6796,
+    "pixel_nn_dist_cgan_min": 3.5564,
+    "feature_nn_dist_real_test_mean": 5.7007,
+    "feature_nn_dist_vae_mean": 8.2433,
+    "feature_nn_dist_cgan_mean": 7.3973,
+    "near_duplicate_threshold_1pct_real": 1.8298,
+    "vae_below_1pct_rate": 0.0,
+    "cgan_below_1pct_rate": 0.0
+  }
+}
