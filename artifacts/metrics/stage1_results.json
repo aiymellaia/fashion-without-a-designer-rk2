@@ -1,0 +1,352 @@
+{
+  "student": "Daurenkyzy Aiym",
+  "student_id": 38083,
+  "stage": 1,
+  "subsample_size": 5000,
+  "eda": {
+    "n_train": 60000,
+    "image_shape": [
+      28,
+      28
+    ],
+    "class_counts_train": {
+      "T-shirt/top": 6000,
+      "Trouser": 6000,
+      "Pullover": 6000,
+      "Dress": 6000,
+      "Coat": 6000,
+      "Sandal": 6000,
+      "Shirt": 6000,
+      "Sneaker": 6000,
+      "Bag": 6000,
+      "Ankle boot": 6000
+    },
+    "global_pixel_mean": 0.28604018688201904,
+    "global_pixel_std": 0.353023886680603,
+    "top_similar_class_pairs": [
+      {
+        "pair": "Coat vs Shirt",
+        "prototype_cosine_sim": 0.9874
+      },
+      {
+        "pair": "Pullover vs Coat",
+        "prototype_cosine_sim": 0.9841
+      },
+      {
+        "pair": "Pullover vs Shirt",
+        "prototype_cosine_sim": 0.9832
+      },
+      {
+        "pair": "T-shirt/top vs Shirt",
+        "prototype_cosine_sim": 0.9489
+      },
+      {
+        "pair": "Sandal vs Ankle boot",
+        "prototype_cosine_sim": 0.9269
+      }
+    ]
+  },
+  "dimensionality_reduction": {
+    "pca_var_explained_2d": 0.46858590841293335,
+    "pca_var_explained_10d": 0.72117018699646,
+    "pca_var_explained_50d": 0.8651031851768494,
+    "trustworthiness_k15": {
+      "pca_2d": 0.9239950048897916,
+      "tsne_perp5": 0.976539381629429,
+      "tsne_perp30": 0.9856821785902354,
+      "tsne_perp100": 0.9866578199052133,
+      "umap_2d": 0.9831120740239223
+    }
+  },
+  "clustering": {
+    "k_selection_table": [
+      {
+        "k": 3,
+        "inertia_mean": 184408.140625,
+        "inertia_std": 0.48513045925812576,
+        "silhouette_mean": 0.21961652636528015,
+        "silhouette_std": 0.00014330199117302482,
+        "davies_bouldin_mean": 1.53695319171051,
+        "davies_bouldin_std": 0.0009849052621192659,
+        "calinski_harabasz_mean": 1501.6020150886316,
+        "calinski_harabasz_std": 0.014247010938546146
+      },
+      {
+        "k": 4,
+        "inertia_mean": 162034.209375,
+        "inertia_std": 1.2638142911440746,
+        "silhouette_mean": 0.21712111234664916,
+        "silhouette_std": 0.00017225310520679678,
+        "davies_bouldin_mean": 1.5692129955900165,
+        "davies_bouldin_std": 0.00022581876815407613,
+        "calinski_harabasz_mean": 1369.0196144676925,
+        "calinski_harabasz_std": 0.023754159732395596
+      },
+      {
+        "k": 5,
+        "inertia_mean": 149232.228125,
+        "inertia_std": 0.07500000000000001,
+        "silhouette_mean": 0.20165300667285918,
+        "silhouette_std": 5.528557038883426e-05,
+        "davies_bouldin_mean": 1.6635938085526014,
+        "davies_bouldin_std": 0.000144020641330571,
+        "calinski_harabasz_mean": 1221.748828998498,
+        "calinski_harabasz_std": 0.0009662449565808754
+      },
+      {
+        "k": 6,
+        "inertia_mean": 137171.51875,
+        "inertia_std": 0.9254644104448317,
+        "silhouette_mean": 0.19668391942977906,
+        "silhouette_std": 6.288150657560285e-05,
+        "davies_bouldin_mean": 1.5839624052583343,
+        "davies_bouldin_std": 0.0009142521071718741,
+        "calinski_harabasz_mean": 1150.941948562946,
+        "calinski_harabasz_std": 0.015436578400193001
+      },
+      {
+        "k": 7,
+        "inertia_mean": 129170.6234375,
+        "inertia_std": 0.335606668493789,
+        "silhouette_mean": 0.20830823481082916,
+        "silhouette_std": 0.00018057879070257381,
+        "davies_bouldin_mean": 1.6338341383180333,
+        "davies_bouldin_std": 0.001125208202640937,
+        "calinski_harabasz_mean": 1069.8694120091116,
+        "calinski_harabasz_std": 0.007795334316647081
+      },
+      {
+        "k": 8,
+        "inertia_mean": 122711.2,
+        "inertia_std": 1.783972699833156,
+        "silhouette_mean": 0.20126566886901856,
+        "silhouette_std": 0.0001835282540518918,
+        "davies_bouldin_mean": 1.5774612516906352,
+        "davies_bouldin_std": 0.002721821413231844,
+        "calinski_harabasz_mean": 1002.6465765343139,
+        "calinski_harabasz_std": 0.025083053711023925
+      },
+      {
+        "k": 9,
+        "inertia_mean": 117781.7359375,
+        "inertia_std": 100.45975968232099,
+        "silhouette_mean": 0.20046207308769226,
+        "silhouette_std": 0.0038149474470677174,
+        "davies_bouldin_mean": 1.5188289682420555,
+        "davies_bouldin_std": 0.023268985965110768,
+        "calinski_harabasz_mean": 939.9625557136718,
+        "calinski_harabasz_std": 1.333462987317948
+      },
+      {
+        "k": 10,
+        "inertia_mean": 113323.034375,
+        "inertia_std": 115.70351394684795,
+        "silhouette_mean": 0.19517975449562072,
+        "silhouette_std": 0.00405513809536912,
+        "davies_bouldin_mean": 1.5620436127557458,
+        "davies_bouldin_std": 0.023444984240739177,
+        "calinski_harabasz_mean": 890.0385533877288,
+        "calinski_harabasz_std": 1.4745023025469493
+      },
+      {
+        "k": 12,
+        "inertia_mean": 104558.878125,
+        "inertia_std": 221.7669685609797,
+        "silhouette_mean": 0.18550356328487397,
+        "silhouette_std": 0.004194870460993312,
+        "davies_bouldin_mean": 1.658743750164274,
+        "davies_bouldin_std": 0.0160496914710686,
+        "calinski_harabasz_mean": 826.947746518972,
+        "calinski_harabasz_std": 2.706951945640483
+      }
+    ],
+    "selected_k": 5,
+    "method_comparison": {
+      "kmeans": {
+        "silhouette_mean": 0.20165300667285918,
+        "silhouette_std": 5.528557038883426e-05,
+        "davies_bouldin_mean": 1.6635938085526014,
+        "davies_bouldin_std": 0.000144020641330571,
+        "ari_vs_true_mean": 0.27567515342703547,
+        "ari_vs_true_std": 8.071283947905171e-05,
+        "nmi_vs_true_mean": 0.41729148354538337,
+        "nmi_vs_true_std": 0.00010318207009367154
+      },
+      "gmm_diag": {
+        "silhouette_mean": 0.12162823230028152,
+        "silhouette_std": 0.00020123357934785288,
+        "davies_bouldin_mean": 1.6552279228791142,
+        "davies_bouldin_std": 0.00018535305128486462,
+        "ari_vs_true_mean": 0.21847735721123293,
+        "ari_vs_true_std": 0.00024924728139926936,
+        "nmi_vs_true_mean": 0.42449050676707534,
+        "nmi_vs_true_std": 0.00024292504360706496,
+        "bic_mean": 334869.36283858895
+      },
+      "agglomerative_ward": {
+        "silhouette": 0.17034539580345154,
+        "davies_bouldin": 1.717220119701284,
+        "ari_vs_true": 0.3445880474000289,
+        "nmi_vs_true": 0.5089349865915902
+      },
+      "dbscan_diagnostic": [
+        {
+          "eps": 2.5,
+          "n_clusters": 4,
+          "noise_fraction": 0.8058
+        },
+        {
+          "eps": 4.0,
+          "n_clusters": 1,
+          "noise_fraction": 0.1404
+        },
+        {
+          "eps": 5.5,
+          "n_clusters": 1,
+          "noise_fraction": 0.0088
+        },
+        {
+          "eps": 7.0,
+          "n_clusters": 1,
+          "noise_fraction": 0.0004
+        }
+      ]
+    },
+    "bootstrap_20_ari": {
+      "mean": 0.9430675672578589,
+      "std": 0.09047823595477972,
+      "min": 0.5563155088247528,
+      "max": 0.986941195147099
+    },
+    "cluster_profiles": [
+      {
+        "cluster_id": 0,
+        "plain_name": "Lightweight Tops & Dresses",
+        "size": 719,
+        "share": 0.1438,
+        "top_classes": [
+          {
+            "class": "T-shirt/top",
+            "share": 0.456
+          },
+          {
+            "class": "Dress",
+            "share": 0.204
+          },
+          {
+            "class": "Shirt",
+            "share": 0.168
+          }
+        ],
+        "mean_fill_density": 0.519,
+        "mean_aspect_ratio": 0.718,
+        "mean_edge_complexity": 0.156,
+        "description": "Contains 719 garments (14.4% of catalog). Dominated by T-shirt/top (46%) and Dress (20%). Mean fill density=0.52, aspect ratio=0.72."
+      },
+      {
+        "cluster_id": 1,
+        "plain_name": "Casual Low-Top Footwear",
+        "size": 1457,
+        "share": 0.2914,
+        "top_classes": [
+          {
+            "class": "Sandal",
+            "share": 0.312
+          },
+          {
+            "class": "Sneaker",
+            "share": 0.285
+          },
+          {
+            "class": "Shirt",
+            "share": 0.092
+          }
+        ],
+        "mean_fill_density": 0.352,
+        "mean_aspect_ratio": 1.637,
+        "mean_edge_complexity": 0.137,
+        "description": "Contains 1457 garments (29.1% of catalog). Dominated by Sandal (31%) and Sneaker (28%). Mean fill density=0.35, aspect ratio=1.64."
+      },
+      {
+        "cluster_id": 2,
+        "plain_name": "Layered Outerwear & Knitwear",
+        "size": 1091,
+        "share": 0.2182,
+        "top_classes": [
+          {
+            "class": "Pullover",
+            "share": 0.333
+          },
+          {
+            "class": "Coat",
+            "share": 0.31
+          },
+          {
+            "class": "Shirt",
+            "share": 0.196
+          }
+        ],
+        "mean_fill_density": 0.614,
+        "mean_aspect_ratio": 0.792,
+        "mean_edge_complexity": 0.186,
+        "description": "Contains 1091 garments (21.8% of catalog). Dominated by Pullover (33%) and Coat (31%). Mean fill density=0.61, aspect ratio=0.79."
+      },
+      {
+        "cluster_id": 3,
+        "plain_name": "Trousers & Vertical Bottoms",
+        "size": 922,
+        "share": 0.1844,
+        "top_classes": [
+          {
+            "class": "Trouser",
+            "share": 0.497
+          },
+          {
+            "class": "Dress",
+            "share": 0.329
+          },
+          {
+            "class": "T-shirt/top",
+            "share": 0.077
+          }
+        ],
+        "mean_fill_density": 0.354,
+        "mean_aspect_ratio": 0.469,
+        "mean_edge_complexity": 0.137,
+        "description": "Contains 922 garments (18.4% of catalog). Dominated by Trouser (50%) and Dress (33%). Mean fill density=0.35, aspect ratio=0.47."
+      },
+      {
+        "cluster_id": 4,
+        "plain_name": "Structured Boots & Heavy Footwear",
+        "size": 811,
+        "share": 0.1622,
+        "top_classes": [
+          {
+            "class": "Ankle boot",
+            "share": 0.562
+          },
+          {
+            "class": "Bag",
+            "share": 0.27
+          },
+          {
+            "class": "Sneaker",
+            "share": 0.105
+          }
+        ],
+        "mean_fill_density": 0.459,
+        "mean_aspect_ratio": 1.404,
+        "mean_edge_complexity": 0.165,
+        "description": "Contains 811 garments (16.2% of catalog). Dominated by Ankle boot (56%) and Bag (27%). Mean fill density=0.46, aspect ratio=1.40."
+      }
+    ]
+  },
+  "null_model_trap": {
+    "real_silhouette": 0.1957,
+    "permuted_null_silhouette": 0.1237,
+    "permuted_null_bootstrap_ari_mean": 0.8311,
+    "permuted_null_bootstrap_ari_std": 0.2,
+    "unimodal_gaussian_k2_silhouette": 0.5496,
+    "takeaway": "Low-perplexity t-SNE hallucinates visually clean islands from permuted noise, and a single unimodal elongated Gaussian achieves Silhouette > 0.50 when cut in half (k=2). Therefore, visual plots and Silhouette alone never prove clusters are real without null checks and bootstrap ARI."
+  }
+}
