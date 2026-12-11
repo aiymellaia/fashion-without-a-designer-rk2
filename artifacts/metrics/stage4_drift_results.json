@@ -1,0 +1,133 @@
+{
+  "student": "Daurenkyzy Aiym",
+  "student_id": 38083,
+  "stage": 4,
+  "thresholds": {
+    "ok": "< 0.10",
+    "warning": "0.10 - 0.25",
+    "critical": ">= 0.25"
+  },
+  "control_no_drift": {
+    "overall_alert": "OK",
+    "max_psi": 0.0074,
+    "features": {
+      "fill_density": {
+        "psi": 0.0066,
+        "alert": "OK",
+        "ks_statistic": 0.022,
+        "ks_pvalue": 0.4623,
+        "ks_drift_detected_p05": false
+      },
+      "mean_intensity": {
+        "psi": 0.0043,
+        "alert": "OK",
+        "ks_statistic": 0.014,
+        "ks_pvalue": 0.9305,
+        "ks_drift_detected_p05": false
+      },
+      "aspect_ratio": {
+        "psi": 0.0074,
+        "alert": "OK",
+        "ks_statistic": 0.0253,
+        "ks_pvalue": 0.2908,
+        "ks_drift_detected_p05": false
+      },
+      "edge_complexity": {
+        "psi": 0.0053,
+        "alert": "OK",
+        "ks_statistic": 0.017,
+        "ks_pvalue": 0.779,
+        "ks_drift_detected_p05": false
+      },
+      "recommender_score": {
+        "psi": 0.0065,
+        "alert": "OK",
+        "ks_statistic": 0.0263,
+        "ks_pvalue": 0.2493,
+        "ks_drift_detected_p05": false
+      }
+    }
+  },
+  "scenario_1_winter_seasonal_shift": {
+    "overall_alert": "CRITICAL",
+    "max_psi": 0.9228,
+    "features": {
+      "fill_density": {
+        "psi": 0.2559,
+        "alert": "CRITICAL",
+        "ks_statistic": 0.1937,
+        "ks_pvalue": 1.356e-49,
+        "ks_drift_detected_p05": true
+      },
+      "mean_intensity": {
+        "psi": 0.9228,
+        "alert": "CRITICAL",
+        "ks_statistic": 0.3527,
+        "ks_pvalue": 5.586e-166,
+        "ks_drift_detected_p05": true
+      },
+      "aspect_ratio": {
+        "psi": 0.224,
+        "alert": "WARNING",
+        "ks_statistic": 0.1133,
+        "ks_pvalue": 3.412e-17,
+        "ks_drift_detected_p05": true
+      },
+      "edge_complexity": {
+        "psi": 0.1581,
+        "alert": "WARNING",
+        "ks_statistic": 0.1657,
+        "ks_pvalue": 2.418e-36,
+        "ks_drift_detected_p05": true
+      },
+      "recommender_score": {
+        "psi": 0.4104,
+        "alert": "CRITICAL",
+        "ks_statistic": 0.3013,
+        "ks_pvalue": 1.441e-120,
+        "ks_drift_detected_p05": true
+      }
+    }
+  },
+  "scenario_2_rotated_noisy_uploads": {
+    "overall_alert": "CRITICAL",
+    "max_psi": 11.647,
+    "features": {
+      "fill_density": {
+        "psi": 0.2321,
+        "alert": "WARNING",
+        "ks_statistic": 0.162,
+        "ks_pvalue": 9.179e-35,
+        "ks_drift_detected_p05": true
+      },
+      "mean_intensity": {
+        "psi": 0.033,
+        "alert": "OK",
+        "ks_statistic": 0.065,
+        "ks_pvalue": 6.214e-06,
+        "ks_drift_detected_p05": true
+      },
+      "aspect_ratio": {
+        "psi": 11.647,
+        "alert": "CRITICAL",
+        "ks_statistic": 0.618,
+        "ks_pvalue": 0.0,
+        "ks_drift_detected_p05": true
+      },
+      "edge_complexity": {
+        "psi": 5.6084,
+        "alert": "CRITICAL",
+        "ks_statistic": 0.7333,
+        "ks_pvalue": 0.0,
+        "ks_drift_detected_p05": true
+      },
+      "recommender_score": {
+        "psi": 0.862,
+        "alert": "CRITICAL",
+        "ks_statistic": 0.383,
+        "ks_pvalue": 1.764e-196,
+        "ks_drift_detected_p05": true
+      }
+    }
+  }
+}
