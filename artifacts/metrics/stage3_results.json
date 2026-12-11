@@ -1,0 +1,310 @@
+{
+  "student": "Daurenkyzy Aiym",
+  "student_id": 38083,
+  "stage": 3,
+  "category_representation_audit": {
+    "overall_accuracy": 0.8878,
+    "worst_category": {
+      "category": "Shirt",
+      "precision": 0.7133,
+      "recall": 0.709,
+      "f1": 0.7111
+    },
+    "best_category": {
+      "category": "Sneaker",
+      "precision": 0.8797,
+      "recall": 0.98,
+      "f1": 0.9272
+    },
+    "max_recall_gap": 0.271,
+    "per_category": [
+      {
+        "category": "T-shirt/top",
+        "precision": 0.8719,
+        "recall": 0.803,
+        "f1": 0.836
+      },
+      {
+        "category": "Trouser",
+        "precision": 0.9918,
+        "recall": 0.965,
+        "f1": 0.9782
+      },
+      {
+        "category": "Pullover",
+        "precision": 0.847,
+        "recall": 0.814,
+        "f1": 0.8302
+      },
+      {
+        "category": "Dress",
+        "precision": 0.8718,
+        "recall": 0.911,
+        "f1": 0.891
+      },
+      {
+        "category": "Coat",
+        "precision": 0.7858,
+        "recall": 0.873,
+        "f1": 0.8271
+      },
+      {
+        "category": "Sandal",
+        "precision": 0.9642,
+        "recall": 0.97,
+        "f1": 0.9671
+      },
+      {
+        "category": "Shirt",
+        "precision": 0.7133,
+        "recall": 0.709,
+        "f1": 0.7111
+      },
+      {
+        "category": "Sneaker",
+        "precision": 0.8797,
+        "recall": 0.98,
+        "f1": 0.9272
+      },
+      {
+        "category": "Bag",
+        "precision": 0.9827,
+        "recall": 0.968,
+        "f1": 0.9753
+      },
+      {
+        "category": "Ankle boot",
+        "precision": 0.9944,
+        "recall": 0.885,
+        "f1": 0.9365
+      }
+    ],
+    "who_is_missing_catalog_audit": [
+      "Non-Western, cultural, and modest attire (e.g., hijab, kimono, sari, shapan) are completely absent from Zalando's 2017 European fast-fashion taxonomy.",
+      "Body-size diversity and adaptive clothing are invisible in standardized 28x28 flat-lay thumbnails.",
+      "Color, fabric texture, and skin-tone context are erased by 1-channel grayscale quantization.",
+      "Even within the 10 included classes, visually nuanced styles like 'Shirt' suffer up to ~20-25% lower recall than rigid silhouettes like 'Trouser' or 'Bag'."
+    ]
+  },
+  "proxy_feature_analysis": {
+    "combined_geometry_proxy_auc": 0.7185,
+    "full_visual_proxy_auc": 0.9472,
+    "single_feature_proxy_aucs": {
+      "aspect_ratio": 0.5648,
+      "fill_density": 0.6563,
+      "top_bottom_diff": 0.6331,
+      "bbox_width": 0.5686,
+      "bbox_height": 0.5996
+    },
+    "strongest_single_proxy": "fill_density",
+    "interpretation": "Even after removing category and group labels, 5 simple geometric silhouette features (led by fill_density and top_bottom_diff) predict the Feminine-coded/Niche group with ROC-AUC = 0.718, and label-free visual features (geometry + PCA-20) reach ROC-AUC = 0.947. Removing the sensitive column does not remove the group signal."
+  },
+  "baseline_fairness_95ci": {
+    "accuracy": {
+      "point": 0.8903,
+      "ci95_low": 0.884,
+      "ci95_high": 0.8963
+    },
+    "demographic_parity_diff": {
+      "point": 0.1464,
+      "ci95_low": 0.1264,
+      "ci95_high": 0.1678
+    },
+    "equalized_odds_diff": {
+      "point": 0.2492,
+      "ci95_low": 0.2221,
+      "ci95_high": 0.276
+    },
+    "tpr_gap_equal_opportunity": {
+      "point": 0.2492,
+      "ci95_low": 0.2221,
+      "ci95_high": 0.276
+    },
+    "fpr_gap": {
+      "point": 0.0436,
+      "ci95_low": 0.0332,
+      "ci95_high": 0.0533
+    }
+  },
+  "intersectional_subgroups_baseline": [
+    {
+      "subgroup": "Core/Unisex \u00d7 Sparse Silhouette",
+      "count": 2986,
+      "accuracy": 0.9019,
+      "selection_rate": 0.4056,
+      "tpr": 0.8515,
+      "fpr": 0.0589
+    },
+    {
+      "subgroup": "Core/Unisex \u00d7 Dense Silhouette",
+      "count": 4014,
+      "accuracy": 0.9355,
+      "selection_rate": 0.5344,
+      "tpr": 0.9298,
+      "fpr": 0.0577
+    },
+    {
+      "subgroup": "Feminine/Niche \u00d7 Sparse Silhouette",
+      "count": 2010,
+      "accuracy": 0.8313,
+      "selection_rate": 0.2866,
+      "tpr": 0.6336,
+      "fpr": 0.0125
+    },
+    {
+      "subgroup": "Feminine/Niche \u00d7 Dense Silhouette",
+      "count": 990,
+      "accuracy": 0.7919,
+      "selection_rate": 0.4273,
+      "tpr": 0.677,
+      "fpr": 0.0212
+    }
+  ],
+  "mitigation_tradeoff_5runs": [
+    {
+      "alpha": 0.0,
+      "accuracy_mean": 0.8894,
+      "accuracy_std": 0.0012,
+      "dpd_mean": 0.1484,
+      "dpd_std": 0.0062,
+      "eod_mean": 0.2514,
+      "eod_std": 0.0083
+    },
+    {
+      "alpha": 0.13,
+      "accuracy_mean": 0.8943,
+      "accuracy_std": 0.001,
+      "dpd_mean": 0.1323,
+      "dpd_std": 0.0067,
+      "eod_mean": 0.2223,
+      "eod_std": 0.0102
+    },
+    {
+      "alpha": 0.27,
+      "accuracy_mean": 0.9002,
+      "accuracy_std": 0.0013,
+      "dpd_mean": 0.1085,
+      "dpd_std": 0.0061,
+      "eod_mean": 0.1786,
+      "eod_std": 0.0105
+    },
+    {
+      "alpha": 0.4,
+      "accuracy_mean": 0.9054,
+      "accuracy_std": 0.0014,
+      "dpd_mean": 0.0876,
+      "dpd_std": 0.005,
+      "eod_mean": 0.1414,
+      "eod_std": 0.0091
+    },
+    {
+      "alpha": 0.53,
+      "accuracy_mean": 0.9104,
+      "accuracy_std": 0.0012,
+      "dpd_mean": 0.0676,
+      "dpd_std": 0.0056,
+      "eod_mean": 0.1079,
+      "eod_std": 0.0079
+    },
+    {
+      "alpha": 0.67,
+      "accuracy_mean": 0.9143,
+      "accuracy_std": 0.0007,
+      "dpd_mean": 0.0491,
+      "dpd_std": 0.0046,
+      "eod_mean": 0.0785,
+      "eod_std": 0.0064
+    },
+    {
+      "alpha": 0.8,
+      "accuracy_mean": 0.918,
+      "accuracy_std": 0.0008,
+      "dpd_mean": 0.0306,
+      "dpd_std": 0.0045,
+      "eod_mean": 0.0511,
+      "eod_std": 0.006
+    },
+    {
+      "alpha": 0.93,
+      "accuracy_mean": 0.9205,
+      "accuracy_std": 0.001,
+      "dpd_mean": 0.0123,
+      "dpd_std": 0.0031,
+      "eod_mean": 0.0257,
+      "eod_std": 0.0033
+    },
+    {
+      "alpha": 1.07,
+      "accuracy_mean": 0.9221,
+      "accuracy_std": 0.0006,
+      "dpd_mean": 0.0043,
+      "dpd_std": 0.0037,
+      "eod_mean": 0.0132,
+      "eod_std": 0.0061
+    },
+    {
+      "alpha": 1.2,
+      "accuracy_mean": 0.9229,
+      "accuracy_std": 0.0011,
+      "dpd_mean": 0.0212,
+      "dpd_std": 0.0042,
+      "eod_mean": 0.0298,
+      "eod_std": 0.0057
+    },
+    {
+      "alpha": 1.33,
+      "accuracy_mean": 0.923,
+      "accuracy_std": 0.0012,
+      "dpd_mean": 0.0395,
+      "dpd_std": 0.0029,
+      "eod_mean": 0.0493,
+      "eod_std": 0.007
+    },
+    {
+      "alpha": 1.47,
+      "accuracy_mean": 0.9213,
+      "accuracy_std": 0.0013,
+      "dpd_mean": 0.0556,
+      "dpd_std": 0.0021,
+      "eod_mean": 0.0718,
+      "eod_std": 0.0047
+    },
+    {
+      "alpha": 1.6,
+      "accuracy_mean": 0.919,
+      "accuracy_std": 0.0015,
+      "dpd_mean": 0.0725,
+      "dpd_std": 0.0044,
+      "eod_mean": 0.0964,
+      "eod_std": 0.0085
+    }
+  ],
+  "selected_mitigation_alpha": 1.07,
+  "mitigated_fairness_95ci": {
+    "accuracy": {
+      "point": 0.9224,
+      "ci95_low": 0.9168,
+      "ci95_high": 0.9277
+    },
+    "demographic_parity_diff": {
+      "point": 0.0098,
+      "ci95_low": 0.0007,
+      "ci95_high": 0.0306
+    },
+    "equalized_odds_diff": {
+      "point": 0.0175,
+      "ci95_low": 0.005,
+      "ci95_high": 0.0344
+    },
+    "tpr_gap_equal_opportunity": {
+      "point": 0.0021,
+      "ci95_low": 0.0003,
+      "ci95_high": 0.0193
+    },
+    "fpr_gap": {
+      "point": 0.0175,
+      "ci95_low": 0.0031,
+      "ci95_high": 0.0344
+    }
+  }
+}
